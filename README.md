@@ -1,5 +1,5 @@
 
-# Olá! Me chamo João Pedro! 😎👨🏽‍💻
+# Olá! Sou o João Pedro Melo! 👨🏽‍💻💫
 
 <br>
 
@@ -9,14 +9,10 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JPedro759&layout=compact&langs_count=10&theme=tokyonight"/>
 </div>
 
-# 👓 Sobre mim
+### Sou desenvolvedor de software com formação em Análise e Desenvolvimento de Sistemas e experiência no desenvolvimento de aplicações Android, iOS e Web. Atualmente, estou cursando Técnico em Logística, a fim de ampliar meus conhecimentos em gestão de estoques, armazenagem, organização de materiais, movimentação de mercadorias e processos da cadeia logística. Tenho objetivo de integrar minha formação tecnológica com os conhecimentos logísticos, compreendendo como a tecnologia pode contribuir para a automação, o controle e a melhoria dos processos operacionais.
+
+### Meus contatos:
 <div>
-  <ul>
-    <li>Desenvolvedor de Software com experiência em Desenvolvimento Mobile (Android & iOS) e em Desenvolvimento Web.</li>
-    <li>Formado como técnico em Desenvolvimento de Sistemas pela Etec Doutora Ruth Cardoso.</li>
-    <li>Graduado em Análise e Desenvolvimento de Sistemas pela Fatec Baixada Santista Rubens Lara.</li>
-  </ul>
-  <br>
   <a href="https://www.linkedin.com/in/joaopedro-softwaredev/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:joaopedromeloo03@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
@@ -24,4 +20,4 @@
 <br>
 
 # 🖥️ Tecnologias
-[![My Skills](https://skillicons.dev/icons?i=js,ts,angular,react,next,cs,java,spring,kotlin,swift,mysql,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,angular,react,java,spring,kotlin,swift,rust,postgresql,git)](https://skillicons.dev)
